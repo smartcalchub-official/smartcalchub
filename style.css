@@ -204,3 +204,7 @@ a:hover{
 #darkModeBtn:hover {
     background: #e68900;
 }
+#darkModeBtn{
+    display:block;
+    margin:20px auto;
+}
