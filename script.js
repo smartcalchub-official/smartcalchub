@@ -196,4 +196,20 @@ function calculateSI() {
         "Simple Interest: ₹" + SI.toFixed(2) +
         "<br>Total Amount: ₹" + total.toFixed(2);
 }
+const searchBox = document.getElementById("searchBox");
+
+searchBox.addEventListener("keyup", function () {
+    let searchText = searchBox.value.toLowerCase();
+
+    let calculators = document.querySelectorAll(".calculator");
+
+    calculators.forEach(function (calc) {
+        let text = calc.innerText.toLowerCase();
+
+        if (text.includes(searchText)) {
+            calc.style.display = "block";
+        } else {
+            calc.style.display = "none";
+        }
+    });
 
