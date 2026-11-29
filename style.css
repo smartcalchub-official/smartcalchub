@@ -211,11 +211,17 @@ a:hover{
 h2{
    font-size:28px;
 }
-background: linear-gradient(
-135deg,
-#06b6d4,
-#3b82f6
-);
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #06b6d4,
+        #3b82f6
+    );
+    margin:0;
+    padding:20px;
+    color:white;
+}
 .tool-card{
     background: rgba(255,255,255,0.15);
     backdrop-filter: blur(8px);
